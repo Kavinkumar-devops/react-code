@@ -99,17 +99,17 @@ function Presentation() {
     return () => clearSlideInterval(); // Clean up on component unmount
   }, []);
 
-  const [showPopup, setShowPopup] = useState(false);
+  // const [showPopup, setShowPopup] = useState(false);
 
-  useEffect(() => {
-    setShowPopup(true);
-  }, []);
+  // useEffect(() => {
+  //   setShowPopup(true);
+  // }, []);
 
   return (
     <>
-      {showPopup && (
+      {/* {showPopup && (
         <Popup image={cImage} onClose={() => setShowPopup(false)} />
-      )}
+      )} */}
       <DefaultNavbar
         routes={routes}
         // transparent
