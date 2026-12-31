@@ -81,7 +81,7 @@ function Newsletter() {
       setFormData({
         firstname: "",
         lastname: "",
-        email: "",
+        email: "", 
         phone: "",
         message: "",
       });
